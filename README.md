@@ -10,7 +10,7 @@ interface graphique (Tkinter).
 - **Arithmétique exacte** (fractions) : aucune erreur d'arrondi
 - Détection des problèmes **non bornés**, **infaisables**, des solutions
   **dégénérées**, des optima multiples et des contraintes redondantes
-- Interface graphique : navigation pas a pas dans les tableaux (pivot, colonne
+- Interface graphique : navigation pas à pas dans les tableaux (pivot, colonne
   entrante et ligne sortante colorés), affichage en décimales, 5 exemples intégrés
 
 ## Structure
