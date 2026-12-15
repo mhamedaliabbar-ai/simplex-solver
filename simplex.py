@@ -4,7 +4,7 @@ simplex.py — Moteur de résolution d'un programme linéaire par la méthode du
 * Méthode des DEUX PHASES : gère les contraintes <=, >=, = et les seconds membres négatifs
 * Variables >= 0, <= 0 ou libres (changement de variable)
 * Arithmétique EXACTE (fractions) : aucune erreur d'arrondi
-* Chaque itération est enregistrée dans une liste de `Step`, réutilisable par la
+* Chaque itération est enregistrée dans une liste de `step`, réutilisable par la
   console (format_step) ou par une interface graphique.
 """
 from dataclasses import dataclass, field
